@@ -803,12 +803,12 @@
       "title": "空间页 TC-018 回放",
       "kind": "html",
       "createdAt": "2026-11-30T03:16:13.831Z",
-      "updatedAt": "2026-11-30T06:45:34.532Z",
-      "rev": 2,
+      "updatedAt": "2026-11-30T06:54:17.477Z",
+      "rev": 3,
       "files": [
         "index.html"
       ],
-      "description": "SPACE-18 侧边栏资料、公告与创作入口 回放（重跑，22.2s 通过）"
+      "description": "SPACE-18 侧边栏资料、公告与创作入口 回放（按新版第 1 步：三段下滑核对 8 类模块 + 公告正文，42.3s 通过）"
     },
     "space-replay-tc019": {
       "id": "space-replay-tc019",
