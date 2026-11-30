@@ -731,12 +731,12 @@
       "title": "空间页 TC-011 回放",
       "kind": "html",
       "createdAt": "2026-11-30T03:15:16.008Z",
-      "updatedAt": "2026-11-30T09:20:48.544Z",
-      "rev": 3,
+      "updatedAt": "2026-11-30T09:25:44.734Z",
+      "rev": 4,
       "files": [
         "index.html"
       ],
-      "description": "SPACE-11 合集和系列列表 回放（切合集后点「合集·xxx」文字进合集详情，31s 通过）"
+      "description": "SPACE-11 合集和系列列表 回放（切合集后点「合集·xxx」文字进合集详情，case_step 修正为 1/2/3）"
     },
     "space-replay-tc012": {
       "id": "space-replay-tc012",
