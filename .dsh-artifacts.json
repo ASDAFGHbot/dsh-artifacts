@@ -786,6 +786,18 @@
       ],
       "description": "SPACE-18 侧边栏资料、公告与创作入口 回放"
     },
+    "space-replay-tc019": {
+      "id": "space-replay-tc019",
+      "title": "空间页 TC-019 回放",
+      "kind": "html",
+      "createdAt": "2026-11-30T03:16:23.049Z",
+      "updatedAt": "2026-11-30T03:16:23.049Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "SPACE-02 登录客态访问他人空间 回放（登录态，客态 546195）"
+    },
     "sy-replay-tc001": {
       "id": "sy-replay-tc001",
       "title": "首页 TC-001 回放",
