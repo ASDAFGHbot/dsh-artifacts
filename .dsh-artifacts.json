@@ -767,12 +767,12 @@
       "title": "空间页 TC-014 回放",
       "kind": "html",
       "createdAt": "2026-11-30T03:15:46.526Z",
-      "updatedAt": "2026-11-30T03:15:46.526Z",
-      "rev": 1,
+      "updatedAt": "2026-11-30T08:01:44.850Z",
+      "rev": 2,
       "files": [
         "index.html"
       ],
-      "description": "SPACE-14 粉丝与关注列表 回放"
+      "description": "SPACE-14 粉丝与关注列表 回放（补齐批量模式与全选）"
     },
     "space-replay-tc015": {
       "id": "space-replay-tc015",
