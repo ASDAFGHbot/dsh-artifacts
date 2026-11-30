@@ -599,12 +599,12 @@
       "title": "空间页精选用例视觉回归总结（qwen3.8-flash）",
       "kind": "html",
       "createdAt": "2026-11-30T03:16:45.605Z",
-      "updatedAt": "2026-11-30T06:24:08.342Z",
-      "rev": 3,
+      "updatedAt": "2026-11-30T06:45:54.576Z",
+      "rev": 4,
       "files": [
         "index.html"
       ],
-      "description": "空间页精选用例视觉回归总结（qwen3.8-flash）：17/18 通过、SPACE-09 悬停置顶卡后校验「编辑置顶/取消置顶」转通过、SPACE-17 写操作未执行、断言明细与截图、18 条在线回放"
+      "description": "空间页精选用例视觉回归总结（qwen3.8-flash）：17/18 通过、SPACE-18 重跑通过、SPACE-17 写操作未执行、断言明细与截图、18 条在线回放"
     },
     "space-replay-tc001": {
       "id": "space-replay-tc001",
