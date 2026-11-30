@@ -750,6 +750,18 @@
       ],
       "description": "SPACE-14 粉丝与关注列表 回放"
     },
+    "space-replay-tc015": {
+      "id": "space-replay-tc015",
+      "title": "空间页 TC-015 回放",
+      "kind": "html",
+      "createdAt": "2026-11-30T03:15:55.003Z",
+      "updatedAt": "2026-11-30T03:15:55.003Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "SPACE-15 动态公共卡与视频卡 回放"
+    },
     "sy-replay-tc001": {
       "id": "sy-replay-tc001",
       "title": "首页 TC-001 回放",
