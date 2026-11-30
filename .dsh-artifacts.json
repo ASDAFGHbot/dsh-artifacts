@@ -707,12 +707,12 @@
       "title": "空间页 TC-009 回放",
       "kind": "html",
       "createdAt": "2026-11-30T03:14:57.710Z",
-      "updatedAt": "2026-11-30T03:14:57.710Z",
-      "rev": 1,
+      "updatedAt": "2026-11-30T06:23:47.210Z",
+      "rev": 2,
       "files": [
         "index.html"
       ],
-      "description": "SPACE-09 置顶与代表作入口 回放（置顶视频已失效）"
+      "description": "SPACE-09 置顶与代表作入口 回放（改为悬停后校验「编辑置顶/取消置顶」显隐，已通过）"
     },
     "space-replay-tc010": {
       "id": "space-replay-tc010",
