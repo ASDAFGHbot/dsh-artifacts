@@ -587,12 +587,12 @@
       "title": "空间页精选用例执行报告（qwen3.8-flash）",
       "kind": "html",
       "createdAt": "2026-11-30T03:16:35.839Z",
-      "updatedAt": "2026-11-30T06:16:04.359Z",
-      "rev": 2,
+      "updatedAt": "2026-11-30T06:23:57.841Z",
+      "rev": 3,
       "files": [
         "index.html"
       ],
-      "description": "空间页精选用例执行报告（qwen3.8-flash）：19 条（执行 17、未执行 2：SPACE-17 写操作 / SPACE-09 前置无置顶数据）、16 通过 1 失败、断言 46/47、17 条在线回放"
+      "description": "空间页精选用例执行报告（qwen3.8-flash）：19 条（执行 18、未执行 1：SPACE-17 写操作）、17 通过 1 失败、断言 49/50、18 条在线回放"
     },
     "laputa-space-summary": {
       "id": "laputa-space-summary",
