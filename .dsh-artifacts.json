@@ -618,6 +618,18 @@
       ],
       "description": "播放器精选 PLAYER-06 全屏、网页全屏与宽屏 回放（含退出全屏后网页全屏/宽屏入口尺寸为 0 的观察）"
     },
+    "player-replay-tc008": {
+      "id": "player-replay-tc008",
+      "title": "播放器 TC-008 回放",
+      "kind": "html",
+      "createdAt": "2026-11-30T12:15:51.653Z",
+      "updatedAt": "2026-11-30T12:15:51.653Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "播放器精选 PLAYER-08 清晰度菜单与切档 回放"
+    },
     "space-replay-tc001": {
       "id": "space-replay-tc001",
       "title": "空间页 TC-001 回放",
