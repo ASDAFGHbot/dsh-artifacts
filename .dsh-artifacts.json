@@ -755,12 +755,12 @@
       "title": "空间页 TC-013 回放",
       "kind": "html",
       "createdAt": "2026-11-30T03:15:37.819Z",
-      "updatedAt": "2026-11-30T03:15:37.819Z",
-      "rev": 1,
+      "updatedAt": "2026-11-30T08:01:30.624Z",
+      "rev": 2,
       "files": [
         "index.html"
       ],
-      "description": "SPACE-13 追番追剧分类与卡片 回放"
+      "description": "SPACE-13 追番追剧分类与卡片 回放（补齐点击追番卡，落地为播放页）"
     },
     "space-replay-tc014": {
       "id": "space-replay-tc014",
