@@ -659,12 +659,12 @@
       "title": "空间页 TC-005 回放",
       "kind": "html",
       "createdAt": "2026-11-30T03:14:15.555Z",
-      "updatedAt": "2026-11-30T03:14:15.555Z",
-      "rev": 1,
+      "updatedAt": "2026-11-30T08:00:47.986Z",
+      "rev": 2,
       "files": [
         "index.html"
       ],
-      "description": "SPACE-05 导航 Tab、数量与切换 回放"
+      "description": "SPACE-05 导航 Tab、数量与关系页跳转 回放（补齐关注数/粉丝数进关系页 + 返回主页态）"
     },
     "space-replay-tc006": {
       "id": "space-replay-tc006",
