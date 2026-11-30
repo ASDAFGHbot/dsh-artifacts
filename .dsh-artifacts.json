@@ -719,12 +719,12 @@
       "title": "空间页 TC-010 回放",
       "kind": "html",
       "createdAt": "2026-11-30T03:15:06.728Z",
-      "updatedAt": "2026-11-30T03:15:06.728Z",
-      "rev": 1,
+      "updatedAt": "2026-11-30T08:00:58.239Z",
+      "rev": 2,
       "files": [
         "index.html"
       ],
-      "description": "SPACE-10 投稿类型、列表与视图切换 回放"
+      "description": "SPACE-10 投稿类型、列表与视图切换 回放（补齐切到图文/音频投稿）"
     },
     "space-replay-tc011": {
       "id": "space-replay-tc011",
