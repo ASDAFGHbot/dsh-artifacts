@@ -647,12 +647,12 @@
       "title": "空间页 TC-004 回放",
       "kind": "html",
       "createdAt": "2026-11-30T03:14:06.319Z",
-      "updatedAt": "2026-11-30T08:00:37.849Z",
-      "rev": 2,
+      "updatedAt": "2026-11-30T09:20:13.786Z",
+      "rev": 3,
       "files": [
         "index.html"
       ],
-      "description": "SPACE-04 主态头图抽屉、预设悬停与视角切换 回放（补齐第 3 步：我的粉丝视角已验证，新访客切换受菜单打开影响）"
+      "description": "SPACE-04 主态头图抽屉与视角预览 回放（按新版 5 步：抽屉 + 悬停预设 + 我的粉丝视角 + 新访客视角 + 关闭预览恢复，47s 通过）"
     },
     "space-replay-tc005": {
       "id": "space-replay-tc005",
