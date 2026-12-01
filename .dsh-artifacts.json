@@ -767,12 +767,12 @@
       "title": "播放器 TC-013 回放",
       "kind": "html",
       "createdAt": "2026-12-01T03:10:42.213Z",
-      "updatedAt": "2026-12-01T09:20:24.351Z",
-      "rev": 3,
+      "updatedAt": "2026-12-01T09:55:06.385Z",
+      "rev": 4,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-013 回放（0/6，弹幕设置入口定位失败）"
+      "description": "播放器 TC-013 回放 v3（3/6，每项重开面板后滑块可用）"
     },
     "player-replay-tc014": {
       "id": "player-replay-tc014",
