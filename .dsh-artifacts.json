@@ -870,18 +870,6 @@
       ],
       "description": "TC-022 回放 v4"
     },
-    "player-replay-tc023": {
-      "id": "player-replay-tc023",
-      "title": "播放器 TC-023 回放",
-      "kind": "html",
-      "createdAt": "2026-12-01T07:58:13.787Z",
-      "updatedAt": "2026-12-01T10:43:36.849Z",
-      "rev": 4,
-      "files": [
-        "index.html"
-      ],
-      "description": "TC-023 回放 v4"
-    },
     "space-replay-tc001": {
       "id": "space-replay-tc001",
       "title": "空间页 TC-001 回放",
@@ -1639,5 +1627,7 @@
       "description": "TC-011 L01 悬停静音预览 Midscene 在线回放（qwen3.8-flash，mid 14135892）"
     }
   },
-  "tombstones": []
+  "tombstones": [
+    "player-replay-tc023"
+  ]
 }
