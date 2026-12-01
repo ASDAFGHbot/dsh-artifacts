@@ -774,6 +774,18 @@
       ],
       "description": "播放器 PLAYER-13 弹幕样式与显示参数 回放（0/4，弹幕设置入口定位失败）"
     },
+    "player-replay-tc014": {
+      "id": "player-replay-tc014",
+      "title": "播放器 TC-014 回放",
+      "kind": "html",
+      "createdAt": "2026-12-01T03:10:52.182Z",
+      "updatedAt": "2026-12-01T03:10:52.182Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "播放器 PLAYER-14 播放设置一级页 回放（4/4 通过）"
+    },
     "space-replay-tc001": {
       "id": "space-replay-tc001",
       "title": "空间页 TC-001 回放",
