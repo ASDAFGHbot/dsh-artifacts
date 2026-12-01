@@ -846,6 +846,18 @@
       ],
       "description": "播放器 TC-019 Hi-Res 入口回放（0/3，入口定位失败）"
     },
+    "player-replay-tc022": {
+      "id": "player-replay-tc022",
+      "title": "播放器 TC-022 回放",
+      "kind": "html",
+      "createdAt": "2026-12-01T07:58:03.706Z",
+      "updatedAt": "2026-12-01T07:58:03.706Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "播放器 TC-022 中括号切集回放（0/3）"
+    },
     "space-replay-tc001": {
       "id": "space-replay-tc001",
       "title": "空间页 TC-001 回放",
