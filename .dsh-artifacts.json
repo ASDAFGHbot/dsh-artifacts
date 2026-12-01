@@ -695,12 +695,12 @@
       "title": "播放器 TC-006 回放",
       "kind": "html",
       "createdAt": "2026-11-30T12:15:42.011Z",
-      "updatedAt": "2026-12-01T09:19:13.511Z",
-      "rev": 6,
+      "updatedAt": "2026-12-01T09:53:25.894Z",
+      "rev": 7,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-006 回放（6/6 通过，去掉浏览器 UI 断言）"
+      "description": "播放器 TC-006 回放 v3（6/6）"
     },
     "player-replay-tc008": {
       "id": "player-replay-tc008",
