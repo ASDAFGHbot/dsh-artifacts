@@ -666,6 +666,18 @@
       ],
       "description": "播放器 PLAYER-03 音量、静音与时间标签 回放（4/4 通过）"
     },
+    "player-replay-tc004": {
+      "id": "player-replay-tc004",
+      "title": "播放器 TC-004 回放",
+      "kind": "html",
+      "createdAt": "2026-12-01T03:09:57.637Z",
+      "updatedAt": "2026-12-01T03:09:57.637Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "播放器 PLAYER-04 进度悬停缩略图与时间预览 回放（2/3）"
+    },
     "player-replay-tc006": {
       "id": "player-replay-tc006",
       "title": "播放器 TC-006 回放",
