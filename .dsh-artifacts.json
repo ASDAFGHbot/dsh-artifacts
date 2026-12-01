@@ -635,12 +635,12 @@
       "title": "播放器 TC-001 回放",
       "kind": "html",
       "createdAt": "2026-12-01T03:09:28.253Z",
-      "updatedAt": "2026-12-01T03:09:28.253Z",
-      "rev": 1,
+      "updatedAt": "2026-12-01T07:54:54.540Z",
+      "rev": 2,
       "files": [
         "index.html"
       ],
-      "description": "播放器 PLAYER-01 首帧加载与播控出现 回放（2/4）"
+      "description": "播放器 TC-001 回放（3/4，播控栏自动隐藏相关断言失败）"
     },
     "player-replay-tc002": {
       "id": "player-replay-tc002",
