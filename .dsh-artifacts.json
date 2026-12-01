@@ -779,12 +779,12 @@
       "title": "播放器 TC-014 回放",
       "kind": "html",
       "createdAt": "2026-12-01T03:10:52.182Z",
-      "updatedAt": "2026-12-01T09:20:34.737Z",
-      "rev": 3,
+      "updatedAt": "2026-12-01T09:53:46.619Z",
+      "rev": 4,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-014 回放（4/4 通过，改用 BV1jQWg6QEZb）"
+      "description": "播放器 TC-014 回放 v3（4/4）"
     },
     "player-replay-tc015": {
       "id": "player-replay-tc015",
