@@ -755,12 +755,12 @@
       "title": "播放器 TC-011 回放",
       "kind": "html",
       "createdAt": "2026-12-01T03:10:17.630Z",
-      "updatedAt": "2026-12-01T09:53:56.986Z",
-      "rev": 4,
+      "updatedAt": "2026-12-01T10:41:45.663Z",
+      "rev": 5,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-011 回放 v3（2/6，拆步后字号可选中但面板状态不稳）"
+      "description": "TC-011 回放 v4"
     },
     "player-replay-tc012": {
       "id": "player-replay-tc012",
