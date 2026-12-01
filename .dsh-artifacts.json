@@ -644,15 +644,15 @@
     },
     "player-09-j3ou2l": {
       "id": "player-09-j3ou2l",
-      "title": "PLAYER-09 倍速切换与恢复 · 插件执行结果",
+      "title": "播放器精选用例视觉回归（qwen3.8-flash）· PLAYER-09",
       "kind": "html",
       "createdAt": "2026-12-01T12:29:01.407Z",
-      "updatedAt": "2026-12-01T12:29:01.407Z",
-      "rev": 1,
+      "updatedAt": "2026-12-01T12:32:35.393Z",
+      "rev": 2,
       "files": [
         "index.html"
       ],
-      "description": "PLAYER-09 倍速切换与恢复：插件执行结果，3 步 3 断言全通过，含截图与完整回放"
+      "description": "PLAYER-09 倍速切换与恢复：插件执行结果，按原总结页样式生成，1 条用例 3/3 断言通过"
     },
     "player-hybrid-pilot": {
       "id": "player-hybrid-pilot",
