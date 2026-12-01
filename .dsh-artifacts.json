@@ -683,12 +683,12 @@
       "title": "播放器 TC-005 回放",
       "kind": "html",
       "createdAt": "2026-12-01T03:10:07.669Z",
-      "updatedAt": "2026-12-01T09:19:03.071Z",
-      "rev": 3,
+      "updatedAt": "2026-12-01T09:54:22.698Z",
+      "rev": 4,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-005 回放（3/3 通过，区间断言）"
+      "description": "播放器 TC-005 回放 v3（1/3，点击落到 00:40）"
     },
     "player-replay-tc006": {
       "id": "player-replay-tc006",
