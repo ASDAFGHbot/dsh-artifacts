@@ -743,12 +743,12 @@
       "title": "播放器 TC-011 回放",
       "kind": "html",
       "createdAt": "2026-12-01T03:10:17.630Z",
-      "updatedAt": "2026-12-01T07:55:04.962Z",
-      "rev": 2,
+      "updatedAt": "2026-12-01T09:20:01.423Z",
+      "rev": 3,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-011 回放（1/6，字幕设置面板操作失败）"
+      "description": "播放器 TC-011 回放（1/6，字幕大小未生效）"
     },
     "player-replay-tc012": {
       "id": "player-replay-tc012",
