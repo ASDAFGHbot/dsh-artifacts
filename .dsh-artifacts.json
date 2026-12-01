@@ -678,6 +678,18 @@
       ],
       "description": "播放器 PLAYER-04 进度悬停缩略图与时间预览 回放（2/3）"
     },
+    "player-replay-tc005": {
+      "id": "player-replay-tc005",
+      "title": "播放器 TC-005 回放",
+      "kind": "html",
+      "createdAt": "2026-12-01T03:10:07.669Z",
+      "updatedAt": "2026-12-01T03:10:07.669Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "播放器 PLAYER-05 进度点击、拖动与继续播放 回放（3/3 通过）"
+    },
     "player-replay-tc006": {
       "id": "player-replay-tc006",
       "title": "播放器 TC-006 回放",
