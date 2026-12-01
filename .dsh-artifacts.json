@@ -584,15 +584,15 @@
     },
     "laputa-player-report": {
       "id": "laputa-player-report",
-      "title": "播放器 PLAYER-01~26 执行报告（qwen3.8-flash）",
+      "title": "播放器执行报告（23 条，qwen3.8-flash）",
       "kind": "html",
       "createdAt": "2026-11-30T12:16:19.736Z",
-      "updatedAt": "2026-12-01T10:39:27.411Z",
-      "rev": 9,
+      "updatedAt": "2026-12-01T10:47:43.888Z",
+      "rev": 10,
       "files": [
         "index.html"
       ],
-      "description": "播放器全量执行报告 v4（t=12 起播、结尾类后排）：20 条执行、6 通过、断言 53/88"
+      "description": "播放器执行报告（23 条）：已删除 PLAYER-23 DASH / 25 旧稿件 / 26 NC Loader，原 24 顺延为 23。19 条执行、6 通过、断言 51/85"
     },
     "laputa-player-summary": {
       "id": "laputa-player-summary",
