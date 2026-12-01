@@ -839,12 +839,12 @@
       "title": "播放器 TC-018 回放",
       "kind": "html",
       "createdAt": "2026-12-01T03:11:32.010Z",
-      "updatedAt": "2026-12-01T09:55:53.909Z",
-      "rev": 4,
+      "updatedAt": "2026-12-01T10:43:05.208Z",
+      "rev": 5,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-018 回放 v3（1/3，未到片尾）"
+      "description": "TC-018 回放 v4（结尾类，已挪到末尾，t=5）"
     },
     "player-replay-tc019": {
       "id": "player-replay-tc019",
