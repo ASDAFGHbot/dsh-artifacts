@@ -659,12 +659,12 @@
       "title": "播放器 TC-002 回放",
       "kind": "html",
       "createdAt": "2026-12-01T03:09:37.999Z",
-      "updatedAt": "2026-12-01T09:53:04.694Z",
-      "rev": 4,
+      "updatedAt": "2026-12-01T10:40:07.230Z",
+      "rev": 5,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-002 回放 v3（4/4）"
+      "description": "TC-002 回放 v4"
     },
     "player-replay-tc003": {
       "id": "player-replay-tc003",
