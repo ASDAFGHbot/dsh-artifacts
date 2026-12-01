@@ -647,12 +647,12 @@
       "title": "播放器 TC-002 回放",
       "kind": "html",
       "createdAt": "2026-12-01T03:09:37.999Z",
-      "updatedAt": "2026-12-01T03:09:37.999Z",
-      "rev": 1,
+      "updatedAt": "2026-12-01T07:54:11.710Z",
+      "rev": 2,
       "files": [
         "index.html"
       ],
-      "description": "播放器 PLAYER-02 播控按钮与画面点击播放暂停 回放（3/4）"
+      "description": "播放器 TC-002 回放（4/4 通过）"
     },
     "player-replay-tc003": {
       "id": "player-replay-tc003",
