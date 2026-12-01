@@ -762,6 +762,18 @@
       ],
       "description": "播放器 PLAYER-12 弹幕开关与输入框 回放（3/4）"
     },
+    "player-replay-tc013": {
+      "id": "player-replay-tc013",
+      "title": "播放器 TC-013 回放",
+      "kind": "html",
+      "createdAt": "2026-12-01T03:10:42.213Z",
+      "updatedAt": "2026-12-01T03:10:42.213Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "播放器 PLAYER-13 弹幕样式与显示参数 回放（0/4，弹幕设置入口定位失败）"
+    },
     "space-replay-tc001": {
       "id": "space-replay-tc001",
       "title": "空间页 TC-001 回放",
