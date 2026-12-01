@@ -863,12 +863,12 @@
       "title": "播放器 TC-023 回放",
       "kind": "html",
       "createdAt": "2026-12-01T07:58:13.787Z",
-      "updatedAt": "2026-12-01T07:58:13.787Z",
-      "rev": 1,
+      "updatedAt": "2026-12-01T09:21:55.762Z",
+      "rev": 2,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-023 DASH 时长与中段 seek 回放（2/3）"
+      "description": "播放器 TC-023 回放（2/3，seek 落到 82%）"
     },
     "space-replay-tc001": {
       "id": "space-replay-tc001",
