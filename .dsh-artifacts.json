@@ -659,12 +659,12 @@
       "title": "播放器 TC-003 回放",
       "kind": "html",
       "createdAt": "2026-12-01T03:09:48.044Z",
-      "updatedAt": "2026-12-01T09:18:52.587Z",
-      "rev": 3,
+      "updatedAt": "2026-12-01T09:53:15.103Z",
+      "rev": 4,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-003 回放（4/4 通过，静音判定已放宽）"
+      "description": "播放器 TC-003 回放 v3（4/4）"
     },
     "player-replay-tc004": {
       "id": "player-replay-tc004",
