@@ -707,12 +707,12 @@
       "title": "播放器 TC-008 回放",
       "kind": "html",
       "createdAt": "2026-11-30T12:15:51.653Z",
-      "updatedAt": "2026-11-30T12:15:51.653Z",
-      "rev": 1,
+      "updatedAt": "2026-12-01T07:54:23.484Z",
+      "rev": 2,
       "files": [
         "index.html"
       ],
-      "description": "播放器精选 PLAYER-08 清晰度菜单与切档 回放"
+      "description": "播放器 TC-008 回放（3/3 通过）"
     },
     "player-replay-tc009": {
       "id": "player-replay-tc009",
