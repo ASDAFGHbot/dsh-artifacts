@@ -707,12 +707,12 @@
       "title": "播放器 TC-008 回放",
       "kind": "html",
       "createdAt": "2026-11-30T12:15:51.653Z",
-      "updatedAt": "2026-12-01T09:19:23.856Z",
-      "rev": 3,
+      "updatedAt": "2026-12-01T09:53:36.330Z",
+      "rev": 4,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-008 回放（3/3 通过）"
+      "description": "播放器 TC-008 回放 v3（3/3）"
     },
     "player-replay-tc009": {
       "id": "player-replay-tc009",
