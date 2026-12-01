@@ -822,6 +822,18 @@
       ],
       "description": "播放器 PLAYER-17 选集面板与下一集 回放（3/3 通过，番剧 ep323085）"
     },
+    "player-replay-tc018": {
+      "id": "player-replay-tc018",
+      "title": "播放器 TC-018 回放",
+      "kind": "html",
+      "createdAt": "2026-12-01T03:11:32.010Z",
+      "updatedAt": "2026-12-01T03:11:32.010Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "播放器 PLAYER-18 播放结束面板与相关推荐 回放（1/3）"
+    },
     "space-replay-tc001": {
       "id": "space-replay-tc001",
       "title": "空间页 TC-001 回放",
