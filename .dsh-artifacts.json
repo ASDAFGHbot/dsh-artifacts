@@ -786,6 +786,18 @@
       ],
       "description": "播放器 PLAYER-14 播放设置一级页 回放（4/4 通过）"
     },
+    "player-replay-tc015": {
+      "id": "player-replay-tc015",
+      "title": "播放器 TC-015 回放",
+      "kind": "html",
+      "createdAt": "2026-12-01T03:11:01.941Z",
+      "updatedAt": "2026-12-01T03:11:01.941Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "播放器 PLAYER-15 播放方式、比例与策略 回放（5/9）"
+    },
     "space-replay-tc001": {
       "id": "space-replay-tc001",
       "title": "空间页 TC-001 回放",
