@@ -630,6 +630,18 @@
       ],
       "description": "空间页精选用例视觉回归总结（qwen3.8-flash）：17/18 通过、断言 66/67、覆盖缺口 0 条、SPACE-04 五步视角切换全部通过、18 条在线回放"
     },
+    "player-replay-tc001": {
+      "id": "player-replay-tc001",
+      "title": "播放器 TC-001 回放",
+      "kind": "html",
+      "createdAt": "2026-12-01T03:09:28.253Z",
+      "updatedAt": "2026-12-01T03:09:28.253Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "播放器 PLAYER-01 首帧加载与播控出现 回放（2/4）"
+    },
     "player-replay-tc006": {
       "id": "player-replay-tc006",
       "title": "播放器 TC-006 回放",
