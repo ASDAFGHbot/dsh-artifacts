@@ -767,12 +767,12 @@
       "title": "播放器 TC-012 回放",
       "kind": "html",
       "createdAt": "2026-12-01T03:10:27.337Z",
-      "updatedAt": "2026-12-01T09:54:55.196Z",
-      "rev": 4,
+      "updatedAt": "2026-12-01T10:41:56.826Z",
+      "rev": 5,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-012 回放 v3（0/6，换弹幕密集稿件后初始为关闭态）"
+      "description": "TC-012 回放 v4"
     },
     "player-replay-tc013": {
       "id": "player-replay-tc013",
