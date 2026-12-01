@@ -803,12 +803,12 @@
       "title": "播放器 TC-016 回放",
       "kind": "html",
       "createdAt": "2026-12-01T03:11:11.858Z",
-      "updatedAt": "2026-12-01T03:11:11.858Z",
-      "rev": 1,
+      "updatedAt": "2026-12-01T07:56:58.948Z",
+      "rev": 2,
       "files": [
         "index.html"
       ],
-      "description": "播放器 PLAYER-16 键盘快捷键主流路径 回放（3/8）"
+      "description": "播放器 TC-016 回放（5/12，Shift+2 组合键执行器不支持）"
     },
     "player-replay-tc017": {
       "id": "player-replay-tc017",
