@@ -719,12 +719,12 @@
       "title": "播放器 TC-008 回放",
       "kind": "html",
       "createdAt": "2026-11-30T12:15:51.653Z",
-      "updatedAt": "2026-12-01T09:53:36.330Z",
-      "rev": 4,
+      "updatedAt": "2026-12-01T10:41:09.575Z",
+      "rev": 5,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-008 回放 v3（3/3）"
+      "description": "TC-008 回放 v4"
     },
     "player-replay-tc009": {
       "id": "player-replay-tc009",
