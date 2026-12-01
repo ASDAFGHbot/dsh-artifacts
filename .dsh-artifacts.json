@@ -863,12 +863,12 @@
       "title": "播放器 TC-023 回放",
       "kind": "html",
       "createdAt": "2026-12-01T07:58:13.787Z",
-      "updatedAt": "2026-12-01T09:21:55.762Z",
-      "rev": 2,
+      "updatedAt": "2026-12-01T09:56:23.254Z",
+      "rev": 3,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-023 回放（2/3，seek 落到 82%）"
+      "description": "播放器 TC-023 回放 v3（2/3，定位失败）"
     },
     "space-replay-tc001": {
       "id": "space-replay-tc001",
