@@ -863,12 +863,12 @@
       "title": "播放器 TC-022 回放",
       "kind": "html",
       "createdAt": "2026-12-01T07:58:03.706Z",
-      "updatedAt": "2026-12-01T09:56:13.227Z",
-      "rev": 3,
+      "updatedAt": "2026-12-01T10:43:26.280Z",
+      "rev": 4,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-022 回放 v3（2/3）"
+      "description": "TC-022 回放 v4"
     },
     "player-replay-tc023": {
       "id": "player-replay-tc023",
