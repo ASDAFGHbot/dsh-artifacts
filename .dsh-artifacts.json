@@ -1,6 +1,18 @@
 {
   "version": 1,
   "artifacts": {
+    "9-playwright-vfqmlo": {
+      "id": "9-playwright-vfqmlo",
+      "title": "播放器 9 条用例复跑（Playwright 动作 + 视觉判断）",
+      "kind": "html",
+      "createdAt": "2026-12-01T11:20:22.939Z",
+      "updatedAt": "2026-12-01T11:20:22.939Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "播放器 9 条用例复跑：Playwright 精确动作 + DOM 读数 + 视觉复核，9 条中 5 条闭环、3 条部分通过"
+    },
     "bn-replay-tc001": {
       "id": "bn-replay-tc001",
       "title": "banner 回放 TC-001",
