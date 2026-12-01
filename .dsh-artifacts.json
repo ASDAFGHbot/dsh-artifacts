@@ -743,12 +743,12 @@
       "title": "播放器 TC-010 回放",
       "kind": "html",
       "createdAt": "2026-11-30T12:16:10.566Z",
-      "updatedAt": "2026-12-01T09:54:44.587Z",
-      "rev": 4,
+      "updatedAt": "2026-12-01T10:41:35.188Z",
+      "rev": 5,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-010 回放 v3（3/4，双语未开启）"
+      "description": "TC-010 回放 v4"
     },
     "player-replay-tc011": {
       "id": "player-replay-tc011",
