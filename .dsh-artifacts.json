@@ -791,12 +791,12 @@
       "title": "播放器 TC-015 回放",
       "kind": "html",
       "createdAt": "2026-12-01T03:11:01.941Z",
-      "updatedAt": "2026-12-01T07:56:48.644Z",
-      "rev": 2,
+      "updatedAt": "2026-12-01T09:20:45.887Z",
+      "rev": 3,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-015 回放（6/7）"
+      "description": "播放器 TC-015 回放（5/8，播放策略步骤定位失败）"
     },
     "player-replay-tc016": {
       "id": "player-replay-tc016",
