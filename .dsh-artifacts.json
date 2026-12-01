@@ -839,12 +839,12 @@
       "title": "播放器 TC-019 回放",
       "kind": "html",
       "createdAt": "2026-12-01T07:57:54.431Z",
-      "updatedAt": "2026-12-01T09:21:34.754Z",
-      "rev": 2,
+      "updatedAt": "2026-12-01T09:56:03.284Z",
+      "rev": 3,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-019 回放（1/3，Hi-Res 入口定位失败）"
+      "description": "播放器 TC-019 回放 v3（1/3，入口定位失败）"
     },
     "player-replay-tc022": {
       "id": "player-replay-tc022",
