@@ -834,6 +834,18 @@
       ],
       "description": "播放器 TC-018 回放（1/3，进度点击无法到达片尾）"
     },
+    "player-replay-tc019": {
+      "id": "player-replay-tc019",
+      "title": "播放器 TC-019 回放",
+      "kind": "html",
+      "createdAt": "2026-12-01T07:57:54.431Z",
+      "updatedAt": "2026-12-01T07:57:54.431Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "播放器 TC-019 Hi-Res 入口回放（0/3，入口定位失败）"
+    },
     "space-replay-tc001": {
       "id": "space-replay-tc001",
       "title": "空间页 TC-001 回放",
