@@ -755,12 +755,12 @@
       "title": "播放器 TC-012 回放",
       "kind": "html",
       "createdAt": "2026-12-01T03:10:27.337Z",
-      "updatedAt": "2026-12-01T07:56:32.354Z",
-      "rev": 2,
+      "updatedAt": "2026-12-01T09:20:13.054Z",
+      "rev": 3,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-012 回放（1/6，三态弹幕开关）"
+      "description": "播放器 TC-012 回放（1/6，该稿件弹幕较少）"
     },
     "player-replay-tc013": {
       "id": "player-replay-tc013",
