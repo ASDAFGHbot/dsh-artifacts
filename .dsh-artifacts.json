@@ -738,6 +738,18 @@
       ],
       "description": "播放器精选 PLAYER-10 字幕语言、关闭与双语 回放"
     },
+    "player-replay-tc011": {
+      "id": "player-replay-tc011",
+      "title": "播放器 TC-011 回放",
+      "kind": "html",
+      "createdAt": "2026-12-01T03:10:17.630Z",
+      "updatedAt": "2026-12-01T03:10:17.630Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "播放器 PLAYER-11 字幕样式调整 回放（2/3）"
+    },
     "space-replay-tc001": {
       "id": "space-replay-tc001",
       "title": "空间页 TC-001 回放",
