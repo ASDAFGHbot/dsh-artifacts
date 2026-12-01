@@ -851,12 +851,12 @@
       "title": "播放器 TC-022 回放",
       "kind": "html",
       "createdAt": "2026-12-01T07:58:03.706Z",
-      "updatedAt": "2026-12-01T07:58:03.706Z",
-      "rev": 1,
+      "updatedAt": "2026-12-01T09:21:45.508Z",
+      "rev": 2,
       "files": [
         "index.html"
       ],
-      "description": "播放器 TC-022 中括号切集回放（0/3）"
+      "description": "播放器 TC-022 回放（2/3）"
     },
     "player-replay-tc023": {
       "id": "player-replay-tc023",
