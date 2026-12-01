@@ -642,6 +642,18 @@
       ],
       "description": "空间页精选用例视觉回归总结（qwen3.8-flash）：17/18 通过、断言 66/67、覆盖缺口 0 条、SPACE-04 五步视角切换全部通过、18 条在线回放"
     },
+    "player-09-j3ou2l": {
+      "id": "player-09-j3ou2l",
+      "title": "PLAYER-09 倍速切换与恢复 · 插件执行结果",
+      "kind": "html",
+      "createdAt": "2026-12-01T12:29:01.407Z",
+      "updatedAt": "2026-12-01T12:29:01.407Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "PLAYER-09 倍速切换与恢复：插件执行结果，3 步 3 断言全通过，含截图与完整回放"
+    },
     "player-hybrid-pilot": {
       "id": "player-hybrid-pilot",
       "title": "混排试点：Playwright 动作 + 视觉判断",
