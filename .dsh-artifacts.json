@@ -858,6 +858,18 @@
       ],
       "description": "播放器 TC-022 中括号切集回放（0/3）"
     },
+    "player-replay-tc023": {
+      "id": "player-replay-tc023",
+      "title": "播放器 TC-023 回放",
+      "kind": "html",
+      "createdAt": "2026-12-01T07:58:13.787Z",
+      "updatedAt": "2026-12-01T07:58:13.787Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "播放器 TC-023 DASH 时长与中段 seek 回放（2/3）"
+    },
     "space-replay-tc001": {
       "id": "space-replay-tc001",
       "title": "空间页 TC-001 回放",
