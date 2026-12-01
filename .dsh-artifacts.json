@@ -827,12 +827,12 @@
       "title": "播放器 TC-018 回放",
       "kind": "html",
       "createdAt": "2026-12-01T03:11:32.010Z",
-      "updatedAt": "2026-12-01T03:11:32.010Z",
-      "rev": 1,
+      "updatedAt": "2026-12-01T07:57:10.193Z",
+      "rev": 2,
       "files": [
         "index.html"
       ],
-      "description": "播放器 PLAYER-18 播放结束面板与相关推荐 回放（1/3）"
+      "description": "播放器 TC-018 回放（1/3，进度点击无法到达片尾）"
     },
     "space-replay-tc001": {
       "id": "space-replay-tc001",
