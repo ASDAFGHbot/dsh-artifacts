@@ -630,6 +630,18 @@
       ],
       "description": "空间页精选用例视觉回归总结（qwen3.8-flash）：17/18 通过、断言 66/67、覆盖缺口 0 条、SPACE-04 五步视角切换全部通过、18 条在线回放"
     },
+    "player-hybrid-pilot": {
+      "id": "player-hybrid-pilot",
+      "title": "混排试点：Playwright 动作 + 视觉判断",
+      "kind": "html",
+      "createdAt": "2026-12-01T10:11:52.800Z",
+      "updatedAt": "2026-12-01T10:11:52.800Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "混排试点：Playwright 确定性动作 + 视觉模型判断，6/6 一致"
+    },
     "player-replay-tc001": {
       "id": "player-replay-tc001",
       "title": "播放器 TC-001 回放",
