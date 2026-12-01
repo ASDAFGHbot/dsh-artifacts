@@ -815,12 +815,12 @@
       "title": "播放器 TC-017 回放",
       "kind": "html",
       "createdAt": "2026-12-01T03:11:21.746Z",
-      "updatedAt": "2026-12-01T03:11:21.746Z",
-      "rev": 1,
+      "updatedAt": "2026-12-01T07:54:44.071Z",
+      "rev": 2,
       "files": [
         "index.html"
       ],
-      "description": "播放器 PLAYER-17 选集面板与下一集 回放（3/3 通过，番剧 ep323085）"
+      "description": "播放器 TC-017 回放（3/3 通过，番剧选集）"
     },
     "player-replay-tc018": {
       "id": "player-replay-tc018",
