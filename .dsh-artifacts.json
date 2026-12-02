@@ -15,11 +15,11 @@
     },
     "bili-2026-drill-web-summary": {
       "id": "bili-2026-drill-web-summary",
-      "title": "2026 断网演练 · 用户生态 web 8 页面 视觉测试总结",
+      "title": "2026 断网演练 · 用户生态 web 8 页面视觉回归总结（qwen3.8-flash）",
       "kind": "html",
       "createdAt": "2026-12-02T10:05:00.643Z",
-      "updatedAt": "2026-12-02T10:05:00.643Z",
-      "rev": 1,
+      "updatedAt": "2026-12-02T10:18:32.091Z",
+      "rev": 2,
       "files": [
         "index.html",
         "tc002-fail.jpg",
@@ -27,7 +27,7 @@
         "tc005-danmaku.jpg",
         "tc007-season.jpg"
       ],
-      "description": "2026 断网演练 web 8 页面（首页/播放器/播放页/搜索页/空间页/动态页/热门页/分区页）视觉测试总结：14 条用例、13 通过、1 条未得出结论，含逐条证据、失败分析、覆盖与假设项。"
+      "description": "2026 断网演练 web 8 页面视觉回归总结（qwen3.8-flash 轮）：14 条用例、13 通过、TC-002 部分通过（4K 已验证 / Hi-Res 未验证）。含结果表、步骤覆盖矩阵、逐条断言明细 + 截图 + 访问轨迹、工具栏三按钮、点击放大。"
     },
     "bn-replay-tc001": {
       "id": "bn-replay-tc001",
