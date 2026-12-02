@@ -319,15 +319,15 @@
     },
     "dfb-web-replays": {
       "id": "dfb-web-replays",
-      "title": "2026 断网演练 · web 8 页面 逐步回放（149 步）",
+      "title": "2026 断网演练 · web 8 页面 逐步回放（154 步）",
       "kind": "html",
       "createdAt": "2026-12-02T11:18:34.708Z",
-      "updatedAt": "2026-12-02T12:50:33.745Z",
-      "rev": 4,
+      "updatedAt": "2026-12-02T13:00:47.118Z",
+      "rev": 5,
       "files": [
         "index.html"
       ],
-      "description": "2026 断网演练 web 8 页面（14 条用例）逐步回放：149 步，每步动作描述、判定理由与执行时截图。TC-009/010/011/013 已按新用例 md 重跑（tab 切换改用确定性 selector）。"
+      "description": "2026 断网演练 web 8 页面（14 条用例）逐步回放：154 步，含 TC-009/010/011/013 按新用例重跑的完整链路（tab 用确定性 selector、主态空间页按板块位置逐屏下滑）。"
     },
     "laputa-home-2026-11-19-lhfv7l": {
       "id": "laputa-home-2026-11-19-lhfv7l",
