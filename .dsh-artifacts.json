@@ -13,6 +13,22 @@
       ],
       "description": "播放器 9 条用例复跑：Playwright 精确动作 + DOM 读数 + 视觉复核，9 条中 5 条闭环、3 条部分通过"
     },
+    "bili-2026-drill-web-summary": {
+      "id": "bili-2026-drill-web-summary",
+      "title": "2026 断网演练 · 用户生态 web 8 页面 视觉测试总结",
+      "kind": "html",
+      "createdAt": "2026-12-02T10:05:00.643Z",
+      "updatedAt": "2026-12-02T10:05:00.643Z",
+      "rev": 1,
+      "files": [
+        "index.html",
+        "tc002-fail.jpg",
+        "tc003-charge-wall.jpg",
+        "tc005-danmaku.jpg",
+        "tc007-season.jpg"
+      ],
+      "description": "2026 断网演练 web 8 页面（首页/播放器/播放页/搜索页/空间页/动态页/热门页/分区页）视觉测试总结：14 条用例、13 通过、1 条未得出结论，含逐条证据、失败分析、覆盖与假设项。"
+    },
     "bn-replay-tc001": {
       "id": "bn-replay-tc001",
       "title": "banner 回放 TC-001",

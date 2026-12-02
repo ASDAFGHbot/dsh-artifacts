@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'none'" data-dsh-artifacts>
+<meta name="robots" content="noindex, nofollow" data-dsh-artifacts>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 断网演练 · 用户生态 web 8 页面 视觉测试总结</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --panel: #f6f8fa;
+    --fg: #1f2328;
+    --muted: #59636e;
+    --border: #d1d9e0;
+    --accent: #0969da;
+    --pass: #1a7f37;
+    --pass-bg: #dafbe1;
+    --fail: #cf222e;
+    --fail-bg: #ffebe9;
+    --warn: #9a6700;
+    --warn-bg: #fff8c5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117; --panel: #161b22; --fg: #e6edf3; --muted: #9198a1;
+      --border: #3d444d; --accent: #4493f8;
+      --pass: #3fb950; --pass-bg: #12261e; --fail: #f85149; --fail-bg: #2d1214;
+      --warn: #d29922; --warn-bg: #2b2411;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+  main { max-width: 62rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+  h1 { font-size: clamp(1.4rem, 3.6vw, 2rem); line-height: 1.3; margin: 0 0 .5rem; }
+  h2 { font-size: 1.2rem; margin: 2.6rem 0 .9rem; padding-bottom: .4rem; border-bottom: 1px solid var(--border); }
+  h3 { font-size: 1rem; margin: 1.6rem 0 .5rem; }
+  p { margin: .6rem 0; }
+  .sub { color: var(--muted); margin: 0 0 1.2rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .45rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+  .chips li { font-size: .8rem; color: var(--muted); background: var(--panel); border: 1px solid var(--border); border-radius: 999px; padding: .22rem .7rem; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: .8rem; margin: 1.6rem 0 0; }
+  .stat { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.1rem; }
+  .stat .n { font-size: 1.9rem; font-weight: 700; line-height: 1.1; }
+  .stat .l { font-size: .82rem; color: var(--muted); margin-top: .25rem; }
+  .stat.pass .n { color: var(--pass); }
+  .stat.warn .n { color: var(--warn); }
+  .stat.fail .n { color: var(--fail); }
+  .tablewrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: .9rem 0 0; }
+  table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+  th, td { text-align: left; padding: .6rem .75rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { background: var(--panel); font-weight: 600; white-space: nowrap; }
+  tr:last-child td { border-bottom: none; }
+  td.nowrap { white-space: nowrap; }
+  .pill { display: inline-block; font-size: .76rem; font-weight: 600; border-radius: 999px; padding: .12rem .55rem; white-space: nowrap; }
+  .pill.p { color: var(--pass); background: var(--pass-bg); }
+  .pill.f { color: var(--fail); background: var(--fail-bg); }
+  .pill.w { color: var(--warn); background: var(--warn-bg); }
+  .callout { border-left: 3px solid var(--accent); background: var(--panel); border-radius: 0 8px 8px 0; padding: .8rem 1rem; margin: 1rem 0; }
+  .callout.warn { border-left-color: var(--warn); }
+  .callout.bad { border-left-color: var(--fail); }
+  .callout > :first-child { margin-top: 0; }
+  .callout > :last-child { margin-bottom: 0; }
+  ul.tight, ol.tight { margin: .5rem 0 .5rem 1.1rem; padding: 0; }
+  ul.tight li, ol.tight li { margin: .3rem 0; }
+  figure { margin: 1.1rem 0 0; }
+  figure img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 10px; display: block; }
+  figcaption { font-size: .8rem; color: var(--muted); margin-top: .45rem; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .85em; background: var(--panel); border: 1px solid var(--border); border-radius: 4px; padding: .05rem .3rem; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .82rem; }
+  a { color: var(--accent); }
+  @media (max-width: 480px) { th, td { padding: .5rem .55rem; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>2026 断网演练 · 用户生态 web 8 页面 视觉测试总结</h1>
+  <p class="sub">来源：<code>2026断网演练测试用例.xlsx</code> → sheet「用户生态」→「断网期间 sh004 核心功能验证（流量）」→ 业务 <code>web&amp;活动</code> / 模块 <code>web</code>（第 110–124 行）。执行方式：Midscene 纯视觉断言 + 截图存证，prod 环境，只读操作、无造数。</p>
+
+  <ul class="chips">
+    <li>环境：prod（无染色）</li>
+    <li>视口 1440×900</li>
+    <li>用例 14 条 / 步骤 80 / 断言 25</li>
+    <li>账号 mid 14135892 + 充电号 3546788155885974</li>
+    <li>执行时间 2026-12-02 17:44–18:01</li>
+  </ul>
+
+  <div class="stats">
+    <div class="stat pass"><div class="n">13</div><div class="l">通过 passed</div></div>
+    <div class="stat warn"><div class="n">1</div><div class="l">未得出结论 platform_error</div></div>
+    <div class="stat"><div class="n">92.9%</div><div class="l">通过率（分母 14）</div></div>
+    <div class="stat"><div class="n">0</div><div class="l">疑似产品问题</div></div>
+  </div>
+
+  <div class="callout warn">
+    <p><strong>先说结论口径：</strong>本次在普通公网执行，验证的是「web 功能基线是否正常」，<strong>不是</strong>「断网期间多活是否生效」。要验断网语义，需要把流量切到 sh004 隔离机房 / 染色入口后用同一份执行计划复跑，只改 <code>environment.color</code>。</p>
+  </div>
+
+  <h2>逐条结果</h2>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr><th>TC</th><th>页面</th><th>用例</th><th>状态</th><th>关键证据（断言看到的现象）</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="nowrap">TC-001</td><td class="nowrap">首页</td><td>首页展示</td>
+          <td class="nowrap"><span class="pill p">passed</span></td>
+          <td>换一换 + 下滑后仍是多行视频卡（封面/时长/播放量/UP 名齐全），随后点击跳转到播放页《全新捷途旅行者7动态试驾…》</td>
+        </tr>
+        <tr>
+          <td class="nowrap">TC-002</td><td class="nowrap">播放器</td><td>清晰度、音效</td>
+          <td class="nowrap"><span class="pill w">platform_error</span></td>
+          <td>3 次尝试均未打开清晰度/音效面板：①点到弹幕输入框的「弹幕礼仪」②点到弹幕设置齿轮 ③act 规划循环撞 20 次上限</td>
+        </tr>
+        <tr>
+          <td class="nowrap">TC-003</td><td class="nowrap">播放器</td><td>充电视频（未充电试看）</td>
+          <td class="nowrap"><span class="pill p">passed</span></td>
+          <td>画面覆盖层：「该视频为「大开大合」专属视频」+「试看中 · 开通「12元档包月充电」即可观看」</td>
+        </tr>
+        <tr>
+          <td class="nowrap">TC-004</td><td class="nowrap">播放器</td><td>充电视频（已充电）</td>
+          <td class="nowrap"><span class="pill p">passed</span></td>
+          <td>画面正常播放，无付费墙遮罩；右侧合集当前项选中，顶部「充电中」标识</td>
+        </tr>
+        <tr>
+          <td class="nowrap">TC-005</td><td class="nowrap">播放器</td><td>弹幕展示</td>
+          <td class="nowrap"><span class="pill p">passed</span></td>
+          <td>画面多条弹幕：「超侠 泪目了」「苏季文喆我好像你！！！」「2026.11.29 初听…」<br><span style="color:var(--muted)">Excel 原标「不可实现」自动化，本次按需求尝试视觉判定，结论需人眼复核</span></td>
+        </tr>
+        <tr>
+          <td class="nowrap">TC-006</td><td class="nowrap">播放页</td><td>视频 &amp; UP 信息</td>
+          <td class="nowrap"><span class="pill p">passed</span></td>
+          <td>标题《大疆赋能的60000元自行车到底怎么样？Amflow PL评测》+ UP 区头像/昵称（影视飓风）+ 红色「充电」按钮</td>
+        </tr>
+        <tr>
+          <td class="nowrap">TC-007</td><td class="nowrap">播放页</td><td>合集 &amp; 推荐列表</td>
+          <td class="nowrap"><span class="pill p">passed</span></td>
+          <td>右侧「绵羊料理」合集列表（30/161）+ 相关推荐；点击推荐后进入新稿件播放页，标题与画面均已变化</td>
+        </tr>
+        <tr>
+          <td class="nowrap">TC-008</td><td class="nowrap">搜索页</td><td>综合搜索结果</td>
+          <td class="nowrap"><span class="pill p">passed</span></td>
+          <td>结果区多张视频/番剧卡（美少年侦探团、末日降临我清醒独美、医美的真相），无空态；点击后进入《美少年侦探团》第 7 话播放页</td>
+        </tr>
+        <tr>
+          <td class="nowrap">TC-009</td><td class="nowrap">搜索页</td><td>垂直搜索结果</td>
+          <td class="nowrap"><span class="pill p">passed</span></td>
+          <td>顶部「综合/视频/番剧/影视/直播/专栏/用户」tab 齐全，「视频」选中态下结果区为视频卡</td>
+        </tr>
+        <tr>
+          <td class="nowrap">TC-010</td><td class="nowrap">空间页</td><td>主/客态 tab</td>
+          <td class="nowrap"><span class="pill p">passed</span></td>
+          <td>主页（置顶《2026全球总决赛 11月15日 GEN vs BLG》+ 7800 个投稿）→ 动态（动态卡）→ 投稿（稿件列表）→ 合集和系列 42（合集·英雄联盟S16 · 82 等）</td>
+        </tr>
+        <tr>
+          <td class="nowrap">TC-011</td><td class="nowrap">动态页</td><td>动态 feed 流</td>
+          <td class="nowrap"><span class="pill p">passed</span></td>
+          <td>全部（多条动态）→ 视频投稿（带 04:20 时长与播放数）→ 专栏（「25分钟前 · 投稿了文章」）</td>
+        </tr>
+        <tr>
+          <td class="nowrap">TC-012</td><td class="nowrap">动态页</td><td>关注正在直播</td>
+          <td class="nowrap"><span class="pill p">passed</span></td>
+          <td>模块内多张「直播中」卡片（MRA-曹叔、闪光铠、花猫冬冬…），头像与标题正常</td>
+        </tr>
+        <tr>
+          <td class="nowrap">TC-013</td><td class="nowrap">热门页</td><td>综合热门</td>
+          <td class="nowrap"><span class="pill p">passed</span></td>
+          <td>「综合热门」选中态下列表有封面/标题/UP/播放量；点击后进入《have a nice dream》播放页</td>
+        </tr>
+        <tr>
+          <td class="nowrap">TC-014</td><td class="nowrap">分区页</td><td>分区首页</td>
+          <td class="nowrap"><span class="pill p">passed</span></td>
+          <td>顶部 banner（含 bilibili 标志插画）+ 下方视频卡片，无破图、无报错</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>唯一未通过：TC-002 播放器「清晰度、音效」</h2>
+  <p>判定为<strong>测试实现问题（控件定位），不是产品问题</strong>。账号本身是大会员（<code>vipStatus=1 / vipType=2 / 百年大会员</code>，用缓存 session 查 <code>/x/web-interface/nav</code> 确认），4K 与 Hi-Res 的权限前提成立，只是没验出来。</p>
+  <ol class="tight">
+    <li><strong>尝试 1</strong>：悬停「播放器底部播控栏」→ 命中弹幕输入框里的「弹幕礼仪」链接，弹出帮助站（<code>blackboard/help.html</code>）→ 后续断言在错误页上判否。</li>
+    <li><strong>尝试 2</strong>：改为「显示当前清晰度的文字按钮（如「自动」「1080P」）」→ 实际点到弹幕设置齿轮，A1/A2 判否，点击「Hi-Res 无损」定位失败。</li>
+    <li><strong>尝试 3</strong>：改用 <code>act</code> 计划式操作 → 撞 Midscene 规划循环上限 20（270s），按 <code>platform_error</code> 停止。</li>
+  </ol>
+  <p>按「有限修复」规则停在第二轮，未改动预期。复测建议：用确定性 selector（<code>.bpx-player-ctrl-quality</code> 一类）点清晰度、音效面板，只改动作不动断言。</p>
+  <figure>
+    <img src="tc002-fail.jpg" alt="TC-002 断言截图：点成了弹幕设置面板，清晰度面板未打开" loading="lazy">
+    <figcaption>TC-002 断言截图：本应打开清晰度面板，实际弹出的是「按类型过滤」弹幕设置面板。</figcaption>
+  </figure>
+
+  <h2>覆盖与埋点</h2>
+  <div class="grid2">
+    <div>
+      <h3>预期覆盖</h3>
+      <ul class="tight">
+        <li>计划阶段 <strong>15/15</strong> 条预期都有断言引用，<code>expect_missing</code> 为空。</li>
+        <li>TC-002 的预期已被引用，但因定位失败未得出结论 → 4K / 音效属<strong>未覆盖</strong>。</li>
+      </ul>
+      <h3>埋点</h3>
+      <ul class="tight">
+        <li><code>tracking-candidates.json</code> 0 条：这批 web 用例文本不涉及上报 / <code>event_id</code>。</li>
+        <li>计划未声明 <code>tracking</code>，报告埋点区为空，<strong>不是漏跑</strong>。</li>
+      </ul>
+    </div>
+    <div>
+      <h3>人工复核状态</h3>
+      <ul class="tight">
+        <li>23 张断言截图 + 14 条 Midscene 回放已生成。</li>
+        <li>本次执行方的独立视觉复核通道整轮 429 限流（本机无 tesseract 兜底），13 条通过=执行器模型判定 + 截图存证，<strong>仍需人眼过图</strong>。</li>
+        <li>判否的截图与通过用例的回放建议逐条点开核对。</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>假设项与偏离（均记录在 review note）</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>项</th><th>处理</th><th>原因</th></tr></thead>
+      <tbody>
+        <tr><td class="nowrap">TC-006 播放页 URL</td><td><code>BV1x7taefE25</code></td><td>Excel 该行未填测试链接，取同表推荐稿件</td></tr>
+        <tr><td class="nowrap">TC-007 播放页 URL</td><td><code>BV1QxRfYaEBR</code></td><td>原兜底 <code>BV14mKozuEnF</code> 经 API 确认 <code>ugc_season=false</code>（无合集），改用同表带合集稿件；断言未改</td></tr>
+        <tr><td class="nowrap">TC-008 / TC-009 搜索</td><td><code>keyword=美</code></td><td>Excel 未填搜索链接，取同表综合/垂直搜索地址</td></tr>
+        <tr><td class="nowrap">TC-006 断言措辞</td><td>去掉「播放器<strong>下方</strong>」位置绑定</td><td>首次失败因布局实际在播放器上方；预期文本未改</td></tr>
+        <tr><td class="nowrap">TC-005 弹幕</td><td>纳入视觉执行</td><td>Excel 标「不可实现」，按本次要求尝试，结论需人眼复核</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>怎么复现 / 复跑</h2>
+  <p>执行计划与结果都在 run_root 下，断网窗口到了直接复用计划、只改环境即可：</p>
+  <div class="callout">
+    <p><code>drill-web/.web-requirement-test/20261202-1745/</code><br>
+    计划 <code>execution-plan.json</code>　结果 <code>results.json</code>　报告 <code>report/index.html</code>（14 条内嵌回放）<br>
+    用例正文 <code>drill-web/case/2026断网演练-web用例.md</code></p>
+  </div>
+  <p>复跑命令（插件根执行）：<code>node skills/midscene-web-executor/scripts/run.mjs --run-root &lt;run_root&gt; --env-file .env --only TC-002</code>；要验断网语义就把 <code>environment.env</code> 改到演练入口并填 <code>color</code>。</p>
+
+  <h2>截图存证</h2>
+  <figure>
+    <img src="tc003-charge-wall.jpg" alt="TC-003 未充电用户打开充电视频：试看中的充电付费墙" loading="lazy">
+    <figcaption>TC-003：未充电账号打开充电视频 → 「该视频为「大开大合」专属视频」「试看中 · 开通「12元档包月充电」即可观看」。</figcaption>
+  </figure>
+  <figure>
+    <img src="tc007-season.jpg" alt="TC-007 播放页合集列表与相关推荐" loading="lazy">
+    <figcaption>TC-007：右侧合集列表（30/161）与相关推荐列表同时展示。</figcaption>
+  </figure>
+  <figure>
+    <img src="tc005-danmaku.jpg" alt="TC-005 播放器画面上的多条弹幕" loading="lazy">
+    <figcaption>TC-005：画面多条弹幕滚动展示（Excel 原标「不可实现」自动化，此处仅作存证）。</figcaption>
+  </figure>
+
+  <footer>
+    <p>数据源：<code>results.json</code>（视觉执行的唯一事实源）与 <code>report/report-data.json</code>；截图来自 <code>report/cases/&lt;TC&gt;/*.jpg</code>。本页为对外可分享的总结页，完整回放（每条约 8 MB）仅在本地 run_root 的报告里，未随页发布。</p>
+    <p>2026-12-02 · 14 条用例全部执行（含 1 条人工标记用例的尝试性视觉执行）· 未上传 TAPD、未提交代码、未转 Playwright。</p>
+  </footer>
+</main>
+</body>
+</html>
