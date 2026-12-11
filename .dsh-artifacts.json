@@ -924,15 +924,15 @@
     },
     "predict-trend-mock-verify": {
       "id": "predict-trend-mock-verify",
-      "title": "占比走势 · 真实页面 Mock 验证（29/29）",
+      "title": "占比走势 v2 · PRE 真实页面 Mock 验证（30/30）",
       "kind": "html",
       "createdAt": "2026-12-09T10:27:14.374Z",
-      "updatedAt": "2026-12-09T10:27:14.374Z",
-      "rev": 1,
+      "updatedAt": "2026-12-11T03:09:34.015Z",
+      "rev": 2,
       "files": [
         "index.html"
       ],
-      "description": "29 个占比走势场景在真实 UAT 专题页上的 mock 渲染结果，含每场景截图、期望/实际对照与关键发现"
+      "description": "2026-12-11 PRE 真实专题页复测：7 天日期槽、50/50 与 0/0 紫色、无投币日期补 0%；30 个场景截图与断言"
     },
     "space-replay-tc001": {
       "id": "space-replay-tc001",
