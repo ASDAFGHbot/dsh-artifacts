@@ -329,6 +329,18 @@
       ],
       "description": "2026 断网演练 web 8 页面（14 条用例）逐步回放：154 步，含 TC-009/010/011/013 按新用例重跑的完整链路（tab 用确定性 selector、主态空间页按板块位置逐屏下滑）。"
     },
+    "h5-pre-4p66fx": {
+      "id": "h5-pre-4p66fx",
+      "title": "h5 唤端+体验优化 · pre 测试清单与扫码入口",
+      "kind": "html",
+      "createdAt": "2026-12-15T11:58:59.155Z",
+      "updatedAt": "2026-12-15T11:58:59.155Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "h5 唤端+体验优化 pre 测试清单与扫码入口：五组实验自然/分享都测，含全部用例二维码与 C4 timestamp 扫码。"
+    },
     "laputa-home-2026-11-19-lhfv7l": {
       "id": "laputa-home-2026-11-19-lhfv7l",
       "title": "laputa-home 分区视觉回归总结（2026-11-19）",
