@@ -939,12 +939,12 @@
       "title": "占比走势 v3 · UAT 15 场景 Mock 验证",
       "kind": "html",
       "createdAt": "2026-12-15T07:05:28.801Z",
-      "updatedAt": "2026-12-15T07:05:28.801Z",
-      "rev": 1,
+      "updatedAt": "2026-12-15T07:08:33.081Z",
+      "rev": 2,
       "files": [
         "index.html"
       ],
-      "description": "UAT 真实页面 15 个占比走势 mock 场景：7 天日期窗口、0%/50% 紫色、封盘/开奖补未来日期验证；含 2 个待确认问题。"
+      "description": "UAT 真实页面 15 个占比走势 mock 场景报告；已改为紧凑网格，桌面一排 3 个、窄屏 2 个，case 文案仍在图片上方。"
     },
     "space-replay-tc001": {
       "id": "space-replay-tc001",
