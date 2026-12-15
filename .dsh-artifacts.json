@@ -334,12 +334,12 @@
       "title": "h5 唤端+体验优化 · pre 测试清单与扫码入口",
       "kind": "html",
       "createdAt": "2026-12-15T11:58:59.155Z",
-      "updatedAt": "2026-12-15T11:58:59.155Z",
-      "rev": 1,
+      "updatedAt": "2026-12-15T12:10:22.586Z",
+      "rev": 2,
       "files": [
         "index.html"
       ],
-      "description": "h5 唤端+体验优化 pre 测试清单与扫码入口：五组实验自然/分享都测，含全部用例二维码与 C4 timestamp 扫码。"
+      "description": "h5 唤端+体验优化 pre 测试清单与扫码入口：五组真实配置，自然/分享≤30天/分享>30天分别出码，含 timestamp。"
     },
     "laputa-home-2026-11-19-lhfv7l": {
       "id": "laputa-home-2026-11-19-lhfv7l",
