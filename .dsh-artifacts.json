@@ -939,12 +939,12 @@
       "title": "占比走势 v3 · UAT 15 场景 Mock 验证",
       "kind": "html",
       "createdAt": "2026-12-15T07:05:28.801Z",
-      "updatedAt": "2026-12-15T07:15:59.498Z",
-      "rev": 3,
+      "updatedAt": "2026-12-15T07:29:58.643Z",
+      "rev": 4,
       "files": [
         "index.html"
       ],
-      "description": "UAT 15 场景报告：N-02/E-02 按确认口径改为通过，新增 E-07/E-08 文字解释；紧凑网格不变。"
+      "description": "UAT 15 场景报告更新：补齐 recent-bets，选项卡片显示百分比/硬币数；E-07/E-08 标为不符合预期并解释 daily 字段原因。"
     },
     "space-replay-tc001": {
       "id": "space-replay-tc001",
