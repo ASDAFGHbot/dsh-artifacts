@@ -934,6 +934,18 @@
       ],
       "description": "2026-12-11 PRE 真实专题页复测：7 天日期槽、50/50 与 0/0 紫色、无投币日期补 0%；30 个场景截图与断言"
     },
+    "predict-trend-uat-v3": {
+      "id": "predict-trend-uat-v3",
+      "title": "占比走势 v3 · UAT 15 场景 Mock 验证",
+      "kind": "html",
+      "createdAt": "2026-12-15T07:05:28.801Z",
+      "updatedAt": "2026-12-15T07:05:28.801Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "UAT 真实页面 15 个占比走势 mock 场景：7 天日期窗口、0%/50% 紫色、封盘/开奖补未来日期验证；含 2 个待确认问题。"
+    },
     "space-replay-tc001": {
       "id": "space-replay-tc001",
       "title": "空间页 TC-001 回放",
