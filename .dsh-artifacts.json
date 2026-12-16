@@ -334,12 +334,12 @@
       "title": "h5 唤端+体验优化 · 测试清单与扫码入口",
       "kind": "html",
       "createdAt": "2026-12-15T11:58:59.155Z",
-      "updatedAt": "2026-12-16T09:58:43.690Z",
-      "rev": 9,
+      "updatedAt": "2026-12-16T11:18:28.880Z",
+      "rev": 10,
       "files": [
         "index.html"
       ],
-      "description": "h5 唤端+体验优化测试清单与扫码入口：prod 分享链接全部补上 bruda=1，便于 vConsole 调试"
+      "description": "h5 唤端+体验优化测试清单：0.1 分享侧五组全部改为 prod 微信二维码，移除 pre 分组入口"
     },
     "laputa-home-2026-11-19-lhfv7l": {
       "id": "laputa-home-2026-11-19-lhfv7l",
