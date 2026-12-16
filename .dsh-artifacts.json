@@ -331,15 +331,15 @@
     },
     "h5-pre-4p66fx": {
       "id": "h5-pre-4p66fx",
-      "title": "h5 唤端+体验优化 · pre 测试清单与扫码入口",
+      "title": "h5 唤端+体验优化 · 测试清单与扫码入口",
       "kind": "html",
       "createdAt": "2026-12-15T11:58:59.155Z",
-      "updatedAt": "2026-12-15T12:21:54.966Z",
-      "rev": 3,
+      "updatedAt": "2026-12-16T02:56:40.699Z",
+      "rev": 4,
       "files": [
         "index.html"
       ],
-      "description": "h5 唤端+体验优化 pre 测试清单与扫码入口：五组真实配置，自然/分享≤30天/分享>30天分别出码，含 timestamp。"
+      "description": "h5 唤端+体验优化测试清单与扫码入口（最新版）：分享五组 + 自然五组，微信分享需 prod，黑名单线上后补。"
     },
     "laputa-home-2026-11-19-lhfv7l": {
       "id": "laputa-home-2026-11-19-lhfv7l",
